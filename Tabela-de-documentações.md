@@ -1,5 +1,7 @@
 A tabela de documentações armazena uma lista de documentações ProtheusDoc detectadas na Workspace ou nos arquivos abertos.
 
+Ela é utilizada pelo [Hover](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Hover-de-documentações) para apresentar as documentações dos identificadores posicionados baseado na Workspace aberta.
+
 Sempre que um projeto (ou workspace) AdvPL é aberto, a extensão irá varrer os arquivos permitidos da Workspace (verificar a configuração `protheusDoc.include` no VsCode) em busca de documentações ProtheusDoc.
 
 > **Importante:**
