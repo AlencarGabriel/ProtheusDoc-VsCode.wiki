@@ -1,1 +1,2 @@
-Welcome to the ProtheusDoc-VsCode wiki!
+Bem vindo a Wiki da extensão ProtheusDoc-VsCode!
+
