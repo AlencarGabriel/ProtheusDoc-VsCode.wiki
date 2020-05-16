@@ -6,6 +6,8 @@ Ao passar o mouse por um identificador, a rotina irá consultar na [tabela de do
 
 A feature reconhece e apresenta (caso disponível) o tipo do identificador, descrição, parâmetros, retorno, histórico de alterações e a localização da definição.
 
+> Para escolher quais informações deseja ocultar no Hover, acesse a Wiki de [Configurações](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Configurações).
+
 **Obs.:** A extensão identifica a documentação mesmo se for uma chamada de `User Function`:
 
 ![Hover de Documentação ProtheusDoc](https://user-images.githubusercontent.com/10109480/74953170-15199800-53e0-11ea-9428-58b3ecfc5d00.png)
