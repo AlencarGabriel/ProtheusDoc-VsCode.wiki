@@ -20,3 +20,7 @@ No lado esquerdo da página será exibido a árvore de diretórios e arquivos Pr
 
 No lado direito da página será exibido as documentações do arquivo selecionado ou da busca efetuada.
 
+### Core da feature:
+
+Para geração da documentação HTML, a extensão utiliza o projeto NPM: https://github.com/robsonrosilva/protheusDoc. Sendo assim issues referente a problemas ou melhorias devem ser abertas neste repositório do GitHub, para melhor controle dos ajustes.
+
