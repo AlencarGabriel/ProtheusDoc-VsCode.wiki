@@ -1,10 +1,10 @@
 A partir da versão 0.4.0 da extensão, foi disponibilizado um recurso para visualizar as documentações de uma função, método ou classe apenas passsando o mouse pelo identificador.
 
-![Hover de Documentação ProtheusDoc](https://user-images.githubusercontent.com/10109480/74953051-ebf90780-53df-11ea-9f6f-1a8cae64de4c.png)
+![Hover de Documentação ProtheusDoc](https://user-images.githubusercontent.com/10109480/82131622-6c47c280-97ad-11ea-9c38-d918f2051311.png)
 
 Ao passar o mouse por um identificador, a rotina irá consultar na [tabela de documentações](#Tabela-de-Documentações) se existe uma documentação ProtheusDoc para o identificador em questão.
 
-A feature reconhece e apresenta (caso disponível) o tipo do identificador, descrição, parâmetros, retorno e a localização da definição.
+A feature reconhece e apresenta (caso disponível) o tipo do identificador, descrição, parâmetros, retorno, histórico de alterações e a localização da definição.
 
 **Obs.:** A extensão identifica a documentação mesmo se for uma chamada de `User Function`:
 
