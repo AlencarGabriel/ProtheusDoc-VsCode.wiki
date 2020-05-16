@@ -1,6 +1,6 @@
 A partir da versão 0.4.0 da extensão, foi disponibilizado um recurso para visualizar as documentações de uma função, método ou classe apenas passsando o mouse pelo identificador.
 
-![Hover de Documentação ProtheusDoc](https://user-images.githubusercontent.com/10109480/82131622-6c47c280-97ad-11ea-9c38-d918f2051311.png)
+![Hover de Documentação ProtheusDoc](https://user-images.githubusercontent.com/10109480/82132393-ad43d500-97b5-11ea-8b23-7fb73a9dd4db.png)
 
 Ao passar o mouse por um identificador, a rotina irá consultar na [tabela de documentações](#Tabela-de-Documentações) se existe uma documentação ProtheusDoc para o identificador em questão.
 
@@ -16,7 +16,7 @@ A feature reconhece e apresenta (caso disponível) o tipo do identificador, desc
 
 Na linha de localização, existe uma referência ao arquivo onde a documentação em questão foi declarada. Ao clicar sobre o link, o VsCode abrirá o arquivo que contém a declaração e posicionará no início da documentação.
 
-![Link da Documentação](https://user-images.githubusercontent.com/10109480/82131685-3b1bc200-97ae-11ea-92fe-c669a17d2eb4.png)
+![Link da Documentação](https://user-images.githubusercontent.com/10109480/82132408-cba9d080-97b5-11ea-9129-38aa80366f67.png)
 
 ### Assinaturas Duplicadas: 
 
