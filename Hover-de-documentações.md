@@ -10,6 +10,12 @@ A feature reconhece e apresenta (caso disponível) o tipo do identificador, desc
 
 ![Hover de Documentação ProtheusDoc](https://user-images.githubusercontent.com/10109480/74953170-15199800-53e0-11ea-9428-58b3ecfc5d00.png)
 
+### Link da localização:
+
+Na linha de localização, existe uma referência ao arquivo onde a documentação em questão foi declarada. Ao clicar sobre o link, o VsCode abrirá o arquivo que contém a declaração e posicionará no início da documentação.
+
+![Link da Documentação](https://user-images.githubusercontent.com/10109480/82131685-3b1bc200-97ae-11ea-92fe-c669a17d2eb4.png)
+
 ### Assinaturas Duplicadas: 
 
 É possível que hajam identificadores (funções, métodos ou classes) com o mesmo nome na Workspace, ou ainda que arquivos duplicados causem essa situação. 
