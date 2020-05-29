@@ -2,7 +2,7 @@
 
 #### Documentação da Workspace:
 
-É possível exportar para HTML a documentação ProtheusDoc de todos os fontes de uma Workspace, para isso basta executar o comando: `Ctrl + Shift + P` > `ProtheusDoc - Gerar documentação HTML`.
+É possível exportar para HTML a documentação ProtheusDoc de todos os fontes de uma Workspace, para isso basta executar o comando: `Ctrl + Shift + P` > `ProtheusDoc - Gerar documentação HTML - Workspace`.
 
 #### Documentação de pasta:
 
