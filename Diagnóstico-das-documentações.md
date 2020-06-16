@@ -11,7 +11,7 @@ Para auxiliar o desenvolvedor a utilizar o ProtheusDoc segundo a convenção da 
 
 ![Exemplo Validação ProtheusDoc](https://user-images.githubusercontent.com/10109480/84502058-0821fc80-ac8e-11ea-8332-011ca70f772c.png)
 
-## Tabela de diagnósticos implementados:
+## Tabela de diagnósticos implementados
 
 Atributo | Mensagem | Causa | Alternativas |
 :--------|:--------:|:-----:|:------------:|
@@ -29,18 +29,44 @@ Header | Descrição ou identificador da documentação não informado | A sinta
 `@history` | Descrição do histórico não foi informada | Descrição do histórico vazio ou com valor default | Necessário informar a descrição do histórico
 `@since` | Data da documentação não foi informada ou é inválida | Data vazia ou não é um formato válido de data | Informar a data no atributo. Para não utilizar este atributo, considere-o na configuração `protheusDoc.marcadores_ocultos`
 `@version` | Versão da documentação não foi informada ou é inválida |  Versão vazia ou com o valor default | Informar a versão no atributo. Para não utilizar este atributo, considere-o na configuração `protheusDoc.marcadores_ocultos`
+`@example` | Atributo `@example` informado mas não utilizado | Exemplo vazio ou com o valor default | Informar o Exemplo no atributo
+`@see` | Atributo `@see` informado mas não utilizado | "Veja mais" vazio ou com o valor default | Informar um valor no atributo
+`@obs` | Atributo `@obs` informado mas não utilizado | Observação vazia ou com o valor default | Informar uma observação no atributo
+`@link` | Atributo `@link` informado mas não utilizado | Link vazio ou com o valor default | Informar um Link no atributo
 
 > **Importante:** Os valores default adicionados pelos assistentes da extensão também são validados ex.: `param_type`, `return_description`, etc.
 
 Também é diagnosticado pela extensão, atributos ProtheusDoc obrigatórios e importantes que estão faltando.
 
-## Tabela de diagnósticos de atributos faltantes:
+## Tabela de diagnósticos dos atributos faltantes
 
 Atributo | Mensagem | Alternativas |
 :--------|:--------:|:------------:|
 `@type` | Não foi definido o tipo da documentação | Utilize o Snippet `@type` para definir o tipo da documentação
 `@author` | Não foi definido o autor desse identificador | Utilize o Snippet `@author` para definir o autor da documentação ou caso não queira utilizar este atributo, considere-o na configuração `protheusDoc.marcadores_ocultos` 
 `@since` | Não foi definido a data de criação deste identificador | Utilize o Snippet `@since` para definir a data de criação da documentação ou caso não queira utilizar este atributo, considere-o na configuração `protheusDoc.marcadores_ocultos` 
+
+## Desativar diagnóstico dos atributos
+
+É possível desabilitar as validações de duas formas: por atributo ou geral.
+
+Dessa forma não será validado a sintaxe ou se os valores dos atributos não foram informados ou estão inválidos.
+
+#### Desativar validação de atributos específicos:
+
+Para desativar a validação de um atributo opcional específico, adicione-o na configuração `protheusDoc.marcadores_nao_validar`.
+
+**Obs.:** Os atributos `@author`, `@since` e `@version` só não serão validados caso estejam na configuração `protheusDoc.marcadores_ocultos`.
+
+Veja mais sobre essas configurações na Wiki [Configurações](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Configurações).
+
+#### Desativar validação geral:
+
+Caso não deseje que a extensão faça os diagnósticos nas documentações ProtheusDoc, basta desativar na configuração `protheusDoc.valida_atributos`.
+
+Veja mais sobre essa configuração na Wiki [Configurações](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Configurações).
+
+---
 
 > **Importante:** Os diagnósticos do ProtheusDoc não impedem que um fonte seja compilado.
 
