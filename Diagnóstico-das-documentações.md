@@ -11,7 +11,7 @@ Como o ProtheusDoc possui uma [convenção documentada](https://tdn.totvs.com/di
 
 Assim todos poderão aproveitar as features implementadas e as que ainda estão por vir, sem que a extensão precise se preocupar em como cada usuário está utilizando o ProtheusDoc.
 
-Para auxiliar o desenvolvedor a utilizar o ProtheusDoc segundo a convenção da TOTVS, foi implementadao na extensão um diagnóstico  (validador) de sintaxe e valores não informados ou inválidos.
+Para auxiliar o desenvolvedor a utilizar o ProtheusDoc segundo a convenção da TOTVS, foi implementado na extensão um diagnóstico  (validador) de sintaxe e valores não informados ou inválidos.
 
 ![Exemplo Validação ProtheusDoc](https://user-images.githubusercontent.com/10109480/84502058-0821fc80-ac8e-11ea-8332-011ca70f772c.png)
 
@@ -19,7 +19,7 @@ Para auxiliar o desenvolvedor a utilizar o ProtheusDoc segundo a convenção da 
 
 Atributo | Mensagem | Causa | Alternativas |
 :--------|:--------:|:-----:|:------------:|
-Header | Descrição ou identificador da documentação não informado | A sintaxe do cabeçalho pode estar inválida, ou nao foi informado a descrição da documentação | Ajustar a sintaxe ou informar uma descrição válida
+Header | Descrição ou identificador da documentação não informado | A sintaxe do cabeçalho pode estar inválida, ou não foi informado a descrição da documentação | Ajustar a sintaxe ou informar uma descrição válida
 `@type` | Tipo do identificador não informado. Deve ser function, class ou method | O atributo `@type` é obrigatório, e deve ser informado somente os tipos válidos | Utilizar um dos seguintes tipos: `function`, `class` ou `method`. Ou o snippet `@type`, que irá sugerir os tipos válidos
 `@type` | Tipo do identificador inválido. Deve ser function, class ou method | O atributo `@type` deve ser informado somente com os tipos válidos | Utilizar um dos seguintes tipos: `function`, `class` ou `method`. Ou o snippet `@type`, que irá sugerir os tipos válidos
 `@author` | Autor não foi informado | Autor vazio ou com o valor default | Informar o autor no atributo. Para não utilizar este atributo, considere-o na configuração `protheusDoc.marcadores_ocultos`
@@ -75,3 +75,5 @@ Veja mais sobre essa configuração na Wiki [Configurações](https://github.com
 > **Importante:** Os diagnósticos do ProtheusDoc não impedem que um fonte seja compilado.
 
 > **Importante:** Caso tenha dúvidas da estrutura de um atributo, utilize o snippet deste, ou consulte a [convenção do ProtheusDoc](https://tdn.totvs.com/display/tec/ProtheusDOC).
+
+> **Importante:** Recomendamos não utilizar o caractere `@` nas descrições das documentações, pois este é um caractere especial usando para identificar atributos do ProtheusDoc. O uso de `@` pode acarretar em quebras inesperadas e apresentar inconsistências na validação de algum atributo.
