@@ -1,7 +1,3 @@
-> ### **FEATURE EM HOMOLOGAÇÃO!**
-
----
-
 Como o ProtheusDoc possui uma [convenção documentada](https://tdn.totvs.com/display/tec/ProtheusDOC), é importante que ele seja utilizado com um padrão, para que assim possa ser usufruído todos os recursos disponíveis como:
  - [Comandos & recursos](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Comandos)
  - [Documentação HTML](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Documenta%C3%A7%C3%A3o-HTML)
