@@ -4,6 +4,8 @@ Em qualquer trecho de um código AdvPL (futuramente também 4gl), é possível c
 
 ![Snippet ProtheusDoc VsCode](https://user-images.githubusercontent.com/10109480/73039691-d078fc00-3e35-11ea-82ca-cbc63dedbddc.png)
 
+> **Obs.:** Até a versão 0.6.1 o uso desta extensão fazia com que o IntelliSense do VsCode não apresentasse mais as palavras do documento aberto. Agora a extensão irá apresentar além dos Snnipets, as palavras existentes no documento aberto.
+
 ### Command Pallet:
 
 Com o cursor posicionado na assinatura da Função, Método ou Classe ou acima desta, é possível executar o comando: `Ctrl + Shift + P` > `ProtheusDoc - Adicionar bloco de Documentação`.
