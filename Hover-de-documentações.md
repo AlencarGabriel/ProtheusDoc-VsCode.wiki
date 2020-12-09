@@ -6,11 +6,15 @@ Ao passar o mouse por um identificador, a rotina irá consultar na [tabela de do
 
 A feature reconhece e apresenta (caso disponível) o tipo do identificador, descrição, parâmetros, retorno, histórico de alterações e a localização da definição.
 
-> Para escolher quais informações deseja ocultar no Hover, acesse a Wiki de [Configurações](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Configurações).
+> Para escolher quais informações deseja ocultar no Hover utilize a configuração `protheusDoc.marcadores_ocultos_hover`. Veja mais na Wiki de [Configurações](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Configurações).
 
 **Obs.:** A extensão identifica a documentação mesmo se for uma chamada de `User Function`:
 
 ![Hover de Documentação ProtheusDoc](https://user-images.githubusercontent.com/10109480/74953170-15199800-53e0-11ea-9428-58b3ecfc5d00.png)
+
+> **Importante:**
+>
+> Recomendamos não utilizar o caracter `@` nas descrições das documentações, pois este é um caractere especial usando para identificar atributos do ProtheusDoc. O uso de `@` pode acarretar em quebras inesperadas ao apresentar as documentações pelo Hover.
 
 ### Link da localização:
 
