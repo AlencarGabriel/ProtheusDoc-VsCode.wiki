@@ -14,7 +14,7 @@ A feature reconhece e apresenta (caso disponível) o tipo do identificador, desc
 
 > **Importante:**
 >
-> Recomendamos não utilizar o caracter `@` nas descrições das documentações, pois este é um caractere especial usando para identificar atributos do ProtheusDoc. O uso de `@` pode acarretar em quebras inesperadas ao apresentar as documentações pelo Hover.
+> Recomendamos não utilizar o caractere `@` nas descrições das documentações, pois este é um caractere especial usando para identificar atributos do ProtheusDoc. O uso de `@` pode acarretar em quebras inesperadas ao apresentar as documentações pelo Hover.
 
 ### Link da localização:
 
