@@ -1,6 +1,6 @@
 ### Snippets:
 
-Em qualquer trecho de um código AdvPL (futuramente também 4gl), é possível chamar o Snippet `Add ProtheusDoc Block`, basta utilizar o auto complete (`Ctrl + Space`) e começar a digitar o comando `Add ProtheusDoc Block`.
+Em qualquer trecho de um código AdvPL, é possível chamar o Snippet `Add ProtheusDoc Block`, basta utilizar o auto complete (`Ctrl + Space`) e começar a digitar o comando `Add ProtheusDoc Block`.
 
 ![Snippet ProtheusDoc VsCode](https://user-images.githubusercontent.com/10109480/73039691-d078fc00-3e35-11ea-82ca-cbc63dedbddc.png)
 
