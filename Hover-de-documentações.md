@@ -38,6 +38,8 @@ Caso este esteja omitido ou inválido, será apresentado apenas o nome do identi
 
 ### Parâmetros opcionais:
 
-A extensão suporta e trata o uso de parâmetros opcionais nas documentações. Para destacar um parâmetro como opcional, basta colocar o nome do parâmetro desejado entre colchetes: *[nome_parametro]*. Quando um parâmetro é opcional, o hover irá destacá-lo informando que é opcional. 
+A extensão suporta e trata o uso de parâmetros opcionais nas documentações. Para destacar um parâmetro como opcional, basta colocar o nome do parâmetro desejado entre colchetes: *[nome_parametro]*. Quando um parâmetro é opcional, o hover irá destacá-lo informando que é opcional.
+
+**Obs.:** Na [documentação HTML](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/wiki/Documenta%C3%A7%C3%A3o-HTML) é exibido se o parâmetro é de uso opcional ou obrigatório.
 
 ![Parâmetro opcional ProtheusDoc](https://user-images.githubusercontent.com/10109480/111355108-cdf2ea80-8665-11eb-8052-2fb20d8b7043.png)
