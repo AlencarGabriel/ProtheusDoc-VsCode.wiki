@@ -36,7 +36,7 @@ Para que no início da visualização da documentação seja apresentado a demon
 
 Caso este esteja omitido ou inválido, será apresentado apenas o nome do identificador.
 
-### Parâmetros opcionais
+### Parâmetros opcionais:
 
 A extensão suporta e trata o uso de parâmetros opcionais nas documentações. Para destacar um parâmetro como opcional, basta colocar o nome do parâmetro desejado entre colchetes: *[nome_parametro]*. Quando um parâmetro é opcional, o hover irá destacá-lo informando que é opcional. 
 
