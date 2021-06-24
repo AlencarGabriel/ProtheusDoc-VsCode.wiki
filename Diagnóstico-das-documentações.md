@@ -20,9 +20,9 @@ Header | Descrição ou identificador da documentação não informado | A sinta
 `@type` | Tipo do identificador inválido. Deve ser function, class ou method | O atributo `@type` deve ser informado somente com os tipos válidos | Utilizar um dos seguintes tipos: `function`, `class` ou `method`. Ou o snippet `@type`, que irá sugerir os tipos válidos
 `@author` | Autor não foi informado | Autor vazio ou com o valor default | Informar o autor no atributo. Para não utilizar este atributo, considere-o na configuração `protheusDoc.marcadores_ocultos`
 `@param` | Nome do parâmetro não foi informado | Nome do parâmetro vazio ou com valor default | Necessário informar o nome do parâmetro
-`@param` | Tipo do parâmetro não informado ou inválido | O tipo do parâmetro deve ser informado com um tipo válido | Somente são aceitos os tipos: `numeric`, `character`, `date`, `codeblock`, `logical`, `array`, `object` e `variadic`
+`@param` | Tipo do parâmetro não informado ou inválido | O tipo do parâmetro deve ser informado com um tipo válido | Somente são aceitos os tipos: `numeric`, `character`, `date`, `codeblock`, `logical`, `array`, `object`, `variadic`, `decimal`, `json` e `variant`
 `@param` | Descrição do parâmetro não foi informada | Descrição do parâmetro vazio ou com valor default	| Necessário informar a descrição do parâmetro
-`@return` | Tipo do retorno não informado ou inválido | O tipo do retorno deve ser informado com um tipo válido | Somente são aceitos os tipos: `numeric`, `character`, `date`, `codeblock`, `logical`, `array`, `object` e `variadic`
+`@return` | Tipo do retorno não informado ou inválido | O tipo do retorno deve ser informado com um tipo válido | Somente são aceitos os tipos: `numeric`, `character`, `date`, `codeblock`, `logical`, `array`, `object`, `variadic`, `decimal`, `json` e `variant`
 `@return` | Descrição do retorno não foi informada | Descrição do retorno vazio ou com valor default | Necessário informar a descrição do retorno
 `@history` | Data do histórico não foi informada ou é inválida | Data não foi informada ou não é um formato válido de data | Necessário informar uma data para o histórico
 `@history` | Autor do histórico não foi informado | Autor vazio ou com o valor default | Informar o autor no atributo
