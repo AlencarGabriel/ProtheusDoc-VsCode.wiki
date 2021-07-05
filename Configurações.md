@@ -3,7 +3,7 @@ Esta extensão contribui com as seguintes configurações:
 Configuração | Descrição
 ------------ | -----------
 `"protheusDoc.marcadores_ocultos": []` | Ocultar os seguintes atributos não obrigatórios na geração do ProtheusDoc **(version, author, since, params, return)**.
-`"protheusDoc.autor_default": ""` | Nome do autor padrão das documentações ProtheusDoc. Caso esteja vazio o autor será o usuário conectado no SO.
+`"protheusDoc.autor_default": ""` | Nome do autor padrão das documentações ProtheusDoc. Caso esteja vazio o autor será o usuário conectado no SO. **(Compatível com os snippets: @author, @history e @params)**.
 `"protheusDoc.versao_default": ""` | Versão padrão do identificador das documentações ProtheusDoc.
 `"protheusDoc.usa_decoracao": true` | Define se a extensão irá destacar os atributos ProtheusDoc.
 `"protheusDoc.valida_atributos": true` | Define se a extensão irá realizar o diagnóstico dos atributos inválidos ou faltantes.
