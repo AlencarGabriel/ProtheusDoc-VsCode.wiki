@@ -72,6 +72,6 @@ Veja mais sobre essa configuração na Wiki [Configurações](https://github.com
 
 > **Importante:** Caso tenha dúvidas da estrutura de um atributo, utilize o snippet deste, ou consulte a [convenção do ProtheusDoc](https://tdn.totvs.com/display/tec/ProtheusDOC).
 
-> **Importante:** Recomendamos não utilizar o caractere `@` nas descrições das documentações, pois este é um caractere especial usando para identificar atributos do ProtheusDoc. O uso de `@` pode acarretar em quebras inesperadas e apresentar inconsistências na validação de algum atributo.
+> **Importante:** Recomendamos não utilizar o caractere `@` nas descrições das documentações, pois este é um caractere especial usado para identificar atributos do ProtheusDoc. O uso de `@` pode acarretar em quebras inesperadas e apresentar inconsistências na validação de algum atributo.
 
 > Caso encontre algum problema por conta dessa feature, ou perceba que algum Warning apresentado não está correto, fique a vontade para abrir uma [issue ](https://github.com/AlencarGabriel/ProtheusDoc-VsCode/issues) e nos reportar o problema para que possamos avaliar o caso.
